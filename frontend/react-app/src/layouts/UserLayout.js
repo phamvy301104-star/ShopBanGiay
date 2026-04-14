@@ -21,7 +21,7 @@ const UserLayout = () => {
             <Navbar bg="white" expand="lg" className="shadow-sm sticky-top">
                 <Container>
                     <Navbar.Brand as={NavLink} to="/" className="fw-bold text-primary">
-                        🛍️ Shop Thời Trang
+                        � Shop Bán Giày
                     </Navbar.Brand>
                     <Navbar.Toggle />
                     <Navbar.Collapse>
@@ -101,7 +101,7 @@ const UserLayout = () => {
                 <Container>
                     <div className="row">
                         <div className="col-md-4 mb-3">
-                            <h5>🛍️ Shop Thời Trang</h5>
+                            <h5>� Shop Bán Giày</h5>
                             <p className="text-muted">Thời trang chất lượng cho mọi người</p>
                         </div>
                         <div className="col-md-4 mb-3">
@@ -118,7 +118,7 @@ const UserLayout = () => {
                         </div>
                     </div>
                     <hr className="border-secondary" />
-                    <p className="text-center text-muted mb-0">© 2024 Shop Thời Trang. All rights reserved.</p>
+                    <p className="text-center text-muted mb-0">© 2024 Shop Bán Giày. All rights reserved.</p>
                 </Container>
             </footer>
         </div>

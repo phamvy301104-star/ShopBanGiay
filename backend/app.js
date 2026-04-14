@@ -108,7 +108,7 @@ if (!fs.existsSync(uploadsDir)) {
 
 app.listen(PORT, () => {
     console.log(`\n========================================`);
-    console.log(`  SHOP THỜI TRANG - HỆ THỐNG QUẢN LÝ`);
+    console.log(`  SHOP BÁN GIÀY - HỆ THỐNG QUẢN LÝ`);
     console.log(`  Server đang chạy tại: http://localhost:${PORT}`);
     console.log(`  Tài khoản Admin: Lan123 / Lan123`);
     console.log(`========================================\n`);

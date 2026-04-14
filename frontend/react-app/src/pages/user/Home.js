@@ -53,7 +53,7 @@ const Home = () => {
                 <Carousel.Item>
                     <div className="bg-primary text-white py-5" style={{ minHeight: '400px' }}>
                         <Container className="d-flex flex-column justify-content-center h-100 py-5">
-                            <h1 className="display-4 fw-bold">Chào mừng đến Shop Thời Trang</h1>
+                            <h1 className="display-4 fw-bold">Chào mừng đến Shop Bán Giày</h1>
                             <p className="lead">Khám phá bộ sưu tập mới nhất của chúng tôi</p>
                             <div>
                                 <Button as={Link} to="/cua-hang" variant="light" size="lg">

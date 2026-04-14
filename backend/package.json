@@ -1,7 +1,7 @@
 {
   "name": "shop-thoi-trang",
   "version": "1.0.0",
-  "description": "Hệ thống quản lý shop thời trang",
+  "description": "Hệ thống quản lý shop bán giày",
   "main": "app.js",
   "scripts": {
     "start": "node app.js",

@@ -398,8 +398,8 @@ router.post('/api/chatbox', async (req, res) => {
             }
 
             case 'shop_info': {
-                reply = `🏪 **Thông tin Shop Thời Trang**\n\n` +
-                    `📍 Shop Thời Trang - Đồ án Cơ sở\n` +
+                reply = `🏪 **Thông tin Shop Bán Giày**\n\n` +
+                    `📍 Shop Bán Giày - Đồ án Cơ sở\n` +
                     `🏫 Trường Đại học Nam Cần Thơ\n` +
                     `🌐 Website: http://localhost:3000\n\n` +
                     `🛍️ [Xem Cửa hàng](/cua-hang) | 📞 [Liên hệ](/lien-he-user)\n\n` +

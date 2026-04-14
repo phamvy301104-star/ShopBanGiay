@@ -33,7 +33,7 @@ const AdminLayout = () => {
             {/* Sidebar */}
             <div className="sidebar bg-dark text-white" style={{ width: '250px', minHeight: '100vh' }}>
                 <div className="p-3 border-bottom border-secondary">
-                    <h5 className="mb-0">🛍️ Shop Thời Trang</h5>
+                    <h5 className="mb-0">� Shop Bán Giày</h5>
                     <small className="text-muted">Admin Panel</small>
                 </div>
                 <Nav className="flex-column p-2">
