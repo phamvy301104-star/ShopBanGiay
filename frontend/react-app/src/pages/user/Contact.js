@@ -77,7 +77,7 @@ const Contact = () => {
                                 <div>
                                     <h6 className="mb-1">Email</h6>
                                     <p className="text-muted mb-0">
-                                        support@shopthoitrang.com
+                                        support@shopbangiay.com
                                     </p>
                                 </div>
                             </div>
